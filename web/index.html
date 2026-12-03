@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="session-token" content="__SESSION_TOKEN__"><title>채리 오디오 · 내 PC에 소리 담기</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><a class="brand" href="/" aria-label="채리 오디오 홈"><span class="brand-mark">♫</span> 채리 오디오</a><span class="local">내 컴퓨터에서 실행 중</span></header>
+<main>
+<div class="eyebrow">MY LITTLE AUDIO LIBRARY</div>
+<h1>듣고 싶은 순간을,<br><span>소리로 담아두세요.</span></h1>
+<p class="intro">유튜브 영상 주소를 넣고 오디오만 저장하세요.<br>파일은 이 컴퓨터에서 처리됩니다.</p>
+<section class="card" aria-label="오디오 다운로드">
+<div id="dependency" class="notice" role="status" hidden></div>
+<form id="download-form">
+<label class="label" for="url">유튜브 영상 주소</label>
+<input id="url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off" spellcheck="false" required>
+<div class="format-heading"><label class="label" for="format">저장 형식</label><span>한 번에 영상 1개 · 최대 4시간</span></div>
+<select id="format" name="format"><option value="mp3">MP3 · 대부분의 플레이어에서 재생</option><option value="m4a">M4A · AAC 오디오</option><option value="best">원본 오디오 · 불필요한 재인코딩 최소화</option></select>
+<p class="hint">MP3 변환으로 원본보다 음질이 좋아지지는 않습니다.</p>
+<label class="consent"><input id="consent" type="checkbox" required><span>다운로드할 권한이 있는 콘텐츠이며, 아래 저작권·YouTube 이용약관 안내를 확인했습니다.</span></label>
+<button class="primary" id="submit" type="submit">오디오 준비하기</button>
+</form>
+<section id="progress-panel" aria-label="다운로드 진행 상황" hidden>
+<div class="progress-heading"><strong id="stage">오디오 준비 중</strong><button id="cancel" class="text-button" type="button">취소</button></div>
+<progress id="progress" max="100" aria-label="다운로드 진행률"></progress>
+<p id="message" role="status" aria-live="polite"></p>
+<p id="filename"></p>
+<a id="save" class="primary save" hidden download>내 컴퓨터에 저장</a>
+<p id="save-hint" class="hint" hidden>브라우저의 다운로드 폴더에 저장됩니다. 매번 위치를 고르려면 Edge·Chrome 설정에서 ‘다운로드 전에 각 파일의 저장 위치 확인’을 켜세요.</p>
+</section>
+<p id="error" class="error" role="alert" hidden></p>
+</section>
+<div class="privacy"><span>PC 안에서 처리</span><span>계정 로그인 불필요</span><span>서버에 파일 업로드 없음</span></div>
+<details class="legal" open><summary>저작권과 이용약관, 꼭 확인해 주세요</summary>
+<p><strong>혼자 듣는다는 이유만으로 모든 다운로드가 허용되는 것은 아닙니다.</strong> 본인 제작물, 다운로드가 허용된 자료 등 필요한 권한을 확보한 콘텐츠에 사용하세요. 공개 영상이나 Creative Commons 표시도 모든 권리를 자동 보장하지 않습니다.</p>
+<p>저작권법 제30조는 일정한 비영리·개인 이용 등의 복제를 허용하지만, 개별 이용의 적법성과 YouTube 이용약관 준수는 별도로 판단해야 합니다. YouTube는 서비스에서 허용하거나 YouTube 및 필요한 권리자의 사전 서면 허락을 받은 경우 등을 제외한 다운로드를 제한합니다.</p>
+<p>무단 재배포·공개 업로드·판매에 사용하지 마세요. 약국 등 영업장 재생은 개인 감상과 별개의 이용입니다. 이 앱은 로그인 쿠키·유료 접근·DRM 우회 기능을 제공하지 않습니다.</p>
+<div class="legal-links"><a href="https://www.law.go.kr/법령/저작권법/제30조" target="_blank" rel="noreferrer">저작권법 제30조</a><a href="https://www.law.go.kr/법령/저작권법/제104조의2" target="_blank" rel="noreferrer">기술적 보호조치</a><a href="https://www.youtube.com/static?template=terms&amp;hl=ko&amp;gl=KR" target="_blank" rel="noreferrer">YouTube 이용약관</a></div>
+</details>
+<footer>채리 오디오 <span>·</span> Powered by yt-dlp &amp; FFmpeg<br><small>창을 닫아도 실행 프로그램은 유지됩니다. 실행 창에서 Ctrl+C를 누르면 종료됩니다.</small></footer>
+</main></body></html>

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+bin/
+build/
+dist/
+*.spec
+*.mp3
+*.m4a
+*.opus
+*.webm
+*.part
+*.zip
+.DS_Store
